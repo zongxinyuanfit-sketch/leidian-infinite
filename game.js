@@ -1,0 +1,7 @@
+// 微信小游戏主入口文件
+// import './js/libs/weapp-adapter'
+// import './js/libs/symbol'
+
+import Main from './js/main'
+
+new Main()
